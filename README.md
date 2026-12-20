@@ -10,3 +10,4 @@ what I practised.
 | Day | Date | Stack | Build |
 |-----|------|-------|-------|
 | 1 | 2026-12-20 | Python | Expense tracker CLI with JSON storage and pytest tests |
+| 2 | 2026-12-21 | React | Job application tracker board (Vite + React, localStorage, Vitest tests) |
