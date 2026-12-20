@@ -9,3 +9,4 @@ what I practised.
 
 | Day | Date | Stack | Build |
 |-----|------|-------|-------|
+| 1 | 2026-12-20 | Python | Expense tracker CLI with JSON storage and pytest tests |
