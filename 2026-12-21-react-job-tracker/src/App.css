@@ -1,0 +1,97 @@
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1c2333;
+}
+
+header h1 {
+  margin-bottom: 0.25rem;
+}
+
+.stats {
+  color: #4a5568;
+  margin-top: 0;
+}
+
+.add-form {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 1rem 0 1.5rem;
+}
+
+.add-form input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #b6bfcc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.add-form button,
+.card-actions button {
+  padding: 0.5rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background: #2456c8;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.card-actions button {
+  background: #e2e8f0;
+  color: #1c2333;
+}
+
+.error {
+  color: #b91c1c;
+  align-self: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.column {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 0.75rem;
+  min-height: 120px;
+}
+
+.column h2 {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dbe2ec;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.card small {
+  color: #64748b;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.card-actions select {
+  flex: 1;
+  padding: 0.4rem;
+  border-radius: 6px;
+  border: 1px solid #b6bfcc;
+}
