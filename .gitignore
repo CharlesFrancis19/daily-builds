@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+node_modules/
+bin/
+obj/
+.dart_tool/
+build/
+*.class
