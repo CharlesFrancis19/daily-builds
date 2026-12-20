@@ -1,3 +1,11 @@
 # Daily Builds — Charles Francis
 
-One small build every day, rotating through C# / .NET, Flutter, React, Angular, Java and Python.
+One small build every day, rotating through the stacks I work with:
+C# / .NET, Flutter, React, Angular, Java and Python.
+
+The point is simple: consistent, visible practice. Each day gets its own
+folder with a small working project and a short note on what it does and
+what I practised.
+
+| Day | Date | Stack | Build |
+|-----|------|-------|-------|
