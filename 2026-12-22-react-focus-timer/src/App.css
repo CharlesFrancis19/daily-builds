@@ -1,0 +1,131 @@
+.app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 3rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+}
+
+.tagline {
+  margin: 0 0 2rem;
+  color: #98a2b3;
+}
+
+.phase-tabs {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.tab {
+  border: 1px solid #344054;
+  background: #1d2939;
+  color: #d0d5dd;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.tab.active {
+  background: #2e90fa;
+  border-color: #2e90fa;
+  color: #fff;
+}
+
+.timer-card {
+  background: #1d2939;
+  border: 1px solid #344054;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+}
+
+.phase-label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  color: #98a2b3;
+}
+
+.clock {
+  margin: 0.5rem 0 1rem;
+  font-size: 4.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background: #344054;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2e90fa;
+  transition: width 0.4s linear;
+}
+
+.task-label {
+  display: block;
+  text-align: left;
+  font-size: 0.9rem;
+  color: #d0d5dd;
+  margin-bottom: 1.25rem;
+}
+
+.task-label input {
+  display: block;
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #344054;
+  background: #101828;
+  color: #f2f4f7;
+  font-size: 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.controls button {
+  border-radius: 8px;
+  border: 1px solid #344054;
+  background: #101828;
+  color: #f2f4f7;
+  padding: 0.65rem 1.75rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.controls button.primary {
+  background: #2e90fa;
+  border-color: #2e90fa;
+  color: #fff;
+  font-weight: 600;
+}
+
+.stats {
+  color: #98a2b3;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.clear {
+  background: none;
+  border: none;
+  color: #98a2b3;
+  text-decoration: underline;
+  cursor: pointer;
+}
