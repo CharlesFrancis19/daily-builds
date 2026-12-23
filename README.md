@@ -12,3 +12,4 @@ what I practised.
 | 1 | 2026-12-20 | Python | Expense tracker CLI with JSON storage and pytest tests |
 | 2 | 2026-12-21 | React | Job application tracker board (Vite + React, localStorage, Vitest tests) |
 | 3 | 2026-12-22 | React | Focus timer — Pomodoro phases with pure timer logic and 15 Vitest tests |
+| 4 | 2026-12-23 | C# / .NET | Stock checker CLI — inventory, reorder-level alerts and stock value (.NET 8 console + xUnit tests) |
