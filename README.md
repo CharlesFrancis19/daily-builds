@@ -13,3 +13,4 @@ what I practised.
 | 2 | 2026-12-21 | React | Job application tracker board (Vite + React, localStorage, Vitest tests) |
 | 3 | 2026-12-22 | React | Focus timer — Pomodoro phases with pure timer logic and 15 Vitest tests |
 | 4 | 2026-12-23 | C# / .NET | Stock checker CLI — inventory, reorder-level alerts and stock value (.NET 8 console + xUnit tests) |
+| 5 | 2026-12-24 | Java | Habit streak tracker — weekly targets, check-ins and streaks (Java 17, plain-Java test harness, 21 checks) |
