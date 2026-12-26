@@ -15,3 +15,4 @@ what I practised.
 | 4 | 2026-12-23 | C# / .NET | Stock checker CLI — inventory, reorder-level alerts and stock value (.NET 8 console + xUnit tests) |
 | 5 | 2026-12-24 | Java | Habit streak tracker — weekly targets, check-ins and streaks (Java 17, plain-Java test harness, 21 checks) |
 | 6 | 2026-12-25 | Python (Flutter fallback — SDK not installed) | Flashcard study CLI — spaced-repetition scheduling (SM-2 style grades), JSON storage, 17 pytest tests |
+| 7 | 2026-12-26 | Python (Angular fallback — CLI scaffold blocked) | Reading tracker CLI — derived status and progress, search/filter, stats, JSON storage, 18 pytest tests |
