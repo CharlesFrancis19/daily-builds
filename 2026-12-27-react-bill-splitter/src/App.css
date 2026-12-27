@@ -1,0 +1,107 @@
+.app {
+  max-width: 30rem;
+  margin: 2.5rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(28, 39, 51, 0.08);
+}
+
+.app h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.6rem;
+}
+
+.tagline {
+  margin: 0 0 1.25rem;
+  color: #5a6b7a;
+}
+
+.controls {
+  display: grid;
+  gap: 1rem;
+}
+
+.controls label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.controls input {
+  padding: 0.55rem 0.7rem;
+  font-size: 1rem;
+  border: 1px solid #c3ced7;
+  border-radius: 8px;
+}
+
+.tip-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.chip {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #c3ced7;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.chip.active {
+  background: #14666b;
+  border-color: #14666b;
+  color: #fff;
+}
+
+.result dl {
+  display: flex;
+  gap: 2rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.result dl div {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.result dt {
+  color: #5a6b7a;
+  font-size: 0.85rem;
+}
+
+.result dd {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.shares {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.shares li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  background: #eef4f4;
+  border-radius: 8px;
+}
+
+.note {
+  color: #5a6b7a;
+  font-size: 0.85rem;
+}
+
+.error {
+  margin-top: 1.25rem;
+  color: #a33;
+  font-weight: 600;
+}
