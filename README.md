@@ -17,3 +17,4 @@ what I practised.
 | 6 | 2026-12-25 | Python (Flutter fallback — SDK not installed) | Flashcard study CLI — spaced-repetition scheduling (SM-2 style grades), JSON storage, 17 pytest tests |
 | 7 | 2026-12-26 | Python (Angular fallback — CLI scaffold blocked) | Reading tracker CLI — derived status and progress, search/filter, stats, JSON storage, 18 pytest tests |
 | 8 | 2026-12-27 | React | Bill splitter — tip options, integer-cents shares that always sum to the total, 13 Vitest tests |
+| 9 | 2026-12-28 | Python | Task prioritiser CLI — importance/urgency scoring with due-date bonus, Eisenhower quadrants, JSON storage, 29 pytest tests |
