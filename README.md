@@ -18,3 +18,4 @@ what I practised.
 | 7 | 2026-12-26 | Python (Angular fallback — CLI scaffold blocked) | Reading tracker CLI — derived status and progress, search/filter, stats, JSON storage, 18 pytest tests |
 | 8 | 2026-12-27 | React | Bill splitter — tip options, integer-cents shares that always sum to the total, 13 Vitest tests |
 | 9 | 2026-12-28 | Python | Task prioritiser CLI — importance/urgency scoring with due-date bonus, Eisenhower quadrants, JSON storage, 29 pytest tests |
+| 10 | 2026-12-29 | React | Savings goal planner — monthly interest and contributions, time-to-goal and year-end balances, 20 Vitest tests |
