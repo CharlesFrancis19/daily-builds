@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{08101398-3CD8-449C-ACE7-366FE7B8B785}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InvoiceCalculator", "src\InvoiceCalculator\InvoiceCalculator.csproj", "{870228F8-3C97-4951-ADF5-9FB9E9563B05}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{22D38A76-DB91-4BDF-81E9-9B83480C4195}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InvoiceCalculator.Tests", "tests\InvoiceCalculator.Tests\InvoiceCalculator.Tests.csproj", "{1EF06387-6B76-47ED-A706-DE0C4560D95B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{870228F8-3C97-4951-ADF5-9FB9E9563B05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{870228F8-3C97-4951-ADF5-9FB9E9563B05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{870228F8-3C97-4951-ADF5-9FB9E9563B05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{870228F8-3C97-4951-ADF5-9FB9E9563B05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1EF06387-6B76-47ED-A706-DE0C4560D95B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EF06387-6B76-47ED-A706-DE0C4560D95B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EF06387-6B76-47ED-A706-DE0C4560D95B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EF06387-6B76-47ED-A706-DE0C4560D95B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{870228F8-3C97-4951-ADF5-9FB9E9563B05} = {08101398-3CD8-449C-ACE7-366FE7B8B785}
+		{1EF06387-6B76-47ED-A706-DE0C4560D95B} = {22D38A76-DB91-4BDF-81E9-9B83480C4195}
+	EndGlobalSection
+EndGlobal
