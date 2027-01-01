@@ -21,3 +21,4 @@ what I practised.
 | 10 | 2026-12-29 | React | Savings goal planner — monthly interest and contributions, time-to-goal and year-end balances, 20 Vitest tests |
 | 11 | 2026-12-30 | C# / .NET | Invoice calculator CLI — line items, percentage discount, NZ GST (15%), overdue checks (.NET 8 console + xUnit tests, 32 harness-verified assertions) |
 | 12 | 2026-12-31 | Java | Parking fee calculator — 15-min grace period, per-started-hour billing, weekday/weekend rates, daily cap, lost-ticket fee (Java 17, plain-Java test harness, 30 checks) |
+| 13 | 2027-01-01 | Flutter | Hydration tracker — daily 2 L goal, quick-add drink sizes, progress, remaining amount and undo (Flutter 3.50.3, 13 tests passing, analyze clean) |
