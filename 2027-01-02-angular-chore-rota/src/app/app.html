@@ -1,0 +1,86 @@
+<header>
+  <h1>Flat Chore Rota</h1>
+  <p class="tagline">
+    Split the housework fairly — chores are dealt out by effort, so nobody cops the bathroom every week.
+  </p>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Who &amp; what</h2>
+    <div class="setup-grid">
+      <div>
+        <h3>Flatmates</h3>
+        <ul class="people">
+          @for (f of rota.flatmates(); track f.id) {
+            <li>
+              <span>{{ f.name }}</span>
+              <button type="button" class="remove" (click)="rota.removeFlatmate(f.id)" title="Remove flatmate">×</button>
+            </li>
+          } @empty {
+            <li class="none">No flatmates yet — add everyone below.</li>
+          }
+        </ul>
+        <form class="add-row" (ngSubmit)="addFlatmate()">
+          <input
+            type="text"
+            name="flatmateName"
+            [(ngModel)]="newFlatmateName"
+            placeholder="Flatmate name"
+            aria-label="Flatmate name"
+          />
+          <button type="submit">Add</button>
+        </form>
+      </div>
+
+      <div>
+        <h3>Chores</h3>
+        <ul class="people">
+          @for (c of rota.chores(); track c.id) {
+            <li>
+              <span>{{ c.name }} <small>({{ c.effort }} pts, {{ c.timesPerWeek }}×/week)</small></span>
+              <button type="button" class="remove" (click)="rota.removeChore(c.id)" title="Remove chore">×</button>
+            </li>
+          } @empty {
+            <li class="none">No chores yet — add the regular jobs below.</li>
+          }
+        </ul>
+        <form class="add-row chore-form" (ngSubmit)="addChore()">
+          <input
+            type="text"
+            name="choreName"
+            [(ngModel)]="newChoreName"
+            placeholder="Chore name"
+            aria-label="Chore name"
+          />
+          <label>
+            Effort
+            <input type="number" name="choreEffort" [(ngModel)]="newChoreEffort" min="1" max="5" aria-label="Effort points, 1 to 5" />
+          </label>
+          <label>
+            ×/week
+            <input type="number" name="choreTimes" [(ngModel)]="newChoreTimes" min="1" max="7" aria-label="Times per week, 1 to 7" />
+          </label>
+          <button type="submit">Add</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="primary" (click)="rota.generate()">Generate fair rota</button>
+      <button type="button" (click)="rota.resetWeek()">New week (clear ticks)</button>
+      @let p = rota.progress();
+      <span class="progress">{{ p.done }}/{{ p.total }} jobs done ({{ p.percent }}%)</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>This week</h2>
+    <app-week-board />
+  </section>
+
+  <section class="panel">
+    <h2>Fairness</h2>
+    <app-fairness-stats />
+  </section>
+</main>
