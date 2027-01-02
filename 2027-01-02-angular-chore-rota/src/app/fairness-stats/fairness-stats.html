@@ -1,0 +1,22 @@
+@let report = rota.report();
+<p class="verdict">
+  {{ report.label }}
+  <span class="spread">(spread: {{ report.spread }} pts across {{ report.totalEffort }} total)</span>
+</p>
+@if (report.stats.length === 0) {
+  <p class="empty">Add some flatmates to see the fairness breakdown.</p>
+} @else {
+  <ul class="stats">
+    @for (s of report.stats; track s.flatmateId) {
+      <li>
+        <span class="name">{{ s.name }}</span>
+        <span class="bar-track">
+          <span class="bar" [style.width.%]="s.sharePercent"></span>
+        </span>
+        <span class="figures">
+          {{ s.totalEffort }} pts · {{ s.sharePercent }}% · {{ s.doneCount }}/{{ s.assignmentCount }} done
+        </span>
+      </li>
+    }
+  </ul>
+}
