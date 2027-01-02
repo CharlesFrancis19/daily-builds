@@ -1,0 +1,57 @@
+.verdict {
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+}
+
+.spread {
+  color: #6b6252;
+  font-weight: 400;
+  font-size: 0.85rem;
+}
+
+.empty {
+  color: #9a917e;
+  font-style: italic;
+}
+
+.stats {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stats li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.name {
+  width: 6.5rem;
+  font-weight: 600;
+}
+
+.bar-track {
+  flex: 1;
+  height: 0.8rem;
+  background: #ece7db;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar {
+  display: block;
+  height: 100%;
+  background: #c96f2e;
+  border-radius: 999px;
+  min-width: 0;
+}
+
+.figures {
+  color: #6b6252;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
