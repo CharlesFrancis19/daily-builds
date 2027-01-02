@@ -22,3 +22,4 @@ what I practised.
 | 11 | 2026-12-30 | C# / .NET | Invoice calculator CLI — line items, percentage discount, NZ GST (15%), overdue checks (.NET 8 console + xUnit tests, 32 harness-verified assertions) |
 | 12 | 2026-12-31 | Java | Parking fee calculator — 15-min grace period, per-started-hour billing, weekday/weekend rates, daily cap, lost-ticket fee (Java 17, plain-Java test harness, 30 checks) |
 | 13 | 2027-01-01 | Flutter | Hydration tracker — daily 2 L goal, quick-add drink sizes, progress, remaining amount and undo (Flutter 3.50.3, 13 tests passing, analyze clean) |
+| 14 | 2027-01-02 | Angular | Flat chore rota — fair rotation generator balancing effort points, week board with done-tracking, fairness stats (Angular 20, 27 Jest tests passing) |
