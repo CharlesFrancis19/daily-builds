@@ -1,0 +1,20 @@
+<div class="board">
+  @for (day of byDay(); track $index) {
+    <section class="day">
+      <h3>{{ dayNames[$index] }}</h3>
+      @if (day.length === 0) {
+        <p class="empty">Nothing on</p>
+      }
+      @for (a of day; track a.id) {
+        <label class="job" [class.done]="a.done">
+          <input type="checkbox" [checked]="a.done" (change)="rota.toggleDone(a.id)" />
+          <span class="job-main">
+            <span class="job-name">{{ rota.chore(a.choreId)?.name }}</span>
+            <span class="job-who">{{ rota.flatmateName(a.flatmateId) }}</span>
+          </span>
+          <span class="effort" title="Effort points">{{ rota.chore(a.choreId)?.effort }} pts</span>
+        </label>
+      }
+    </section>
+  }
+</div>
